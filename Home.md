@@ -5,12 +5,12 @@ Today these packages and modules still reside in different places.
 not already hosted here.
 - [service-fabric-aspnetcore](/microsoft/service-fabric-aspnetcore) is a public repository hosting older versions of the
 [Microsoft.ServiceFabric.AspNetCore](https://www.nuget.org/packages?q=Microsoft.ServiceFabric.AspNetCore) packages.
-- [service-fabric-client-dotnet](/microsoft/service-fabric-client-dotnet) is a public repository hosting the
+- [service-fabric-client-dotnet](/microsoft/service-fabric-client-dotnet) is a public repository hosting older versions of the
 [Microsoft.ServiceFabric.Client.Http](https://www.nuget.org/packages/Microsoft.ServiceFabric.Client.Http) package and the
 [Microsoft.ServiceFabric.Powershell.Http](https://www.powershellgallery.com/packages/Microsoft.ServiceFabric.Powershell.Http)
 PowerShell module.
 
-Over the next several months, the code will be migrated to this repository, which will be renamed to `service-fabric-dotnet`.
+Once consolidation of the Service Fabric .NET code is completed, this repository will be renamed to `service-fabric-dotnet`.
 
 ## Internal vs Public packages
 
