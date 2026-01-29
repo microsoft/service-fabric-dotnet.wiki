@@ -10,8 +10,6 @@ not already hosted here.
 [Microsoft.ServiceFabric.Powershell.Http](https://www.powershellgallery.com/packages/Microsoft.ServiceFabric.Powershell.Http)
 PowerShell module.
 
-Once consolidation of the Service Fabric .NET code is completed, this repository will be renamed to `service-fabric-dotnet`.
-
 ## Internal vs Public packages
 
 The [Microsoft.ServiceFabric.Diagnostics.Internal](https://www.nuget.org/packages/Microsoft.ServiceFabric.Diagnostics.Internal)
